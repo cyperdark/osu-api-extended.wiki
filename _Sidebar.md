@@ -6,7 +6,7 @@
 - [beatmap.search](/cyperdark/osu-api-extended/wiki/v2.beatmap.search)
 - [beatmap.attributes](/cyperdark/osu-api-extended/wiki/v2.beatmap.attributes)
 - [beatmap.events](/cyperdark/osu-api-extended/wiki/v2.beatmap.events)
-- [beatmap.favourites](/cyperdark/osu-api-extended/wiki/v2.beatmap.favourites)
+- *[beatmap.favourites](/cyperdark/osu-api-extended/wiki/v2.beatmap.favourites)
 - [beatmap.leaderboard](/cyperdark/osu-api-extended/wiki/v2.beatmap.leaderboard)
 - [beatmap.download](/cyperdark/osu-api-extended/wiki/v2.beatmap.download)
 - [beatmap.list](/cyperdark/osu-api-extended/wiki/v2.beatmap.list)
