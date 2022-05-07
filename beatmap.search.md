@@ -6,7 +6,7 @@ const { auth } = require('osu-api-extended');
 
 ```
 ```js
-await auth.login_lazer(username, password);
+await auth.login(client_id, client_secret);
 ```
 
 ## Function
@@ -26,6 +26,7 @@ await v2.beatmap.search()
 | include | ``string`` | ``video`` or ``storyboard``
 | rank | ``string`` | ``XH`` or ``X`` or ``SH`` or ``S`` or ``A`` or ``B`` or ``C`` or ``D``
 | nfsw | ``boolean`` | ``true`` or ``false``
+
 ## Response
 ```typescript
 export interface response {
