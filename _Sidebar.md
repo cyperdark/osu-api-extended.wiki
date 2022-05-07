@@ -5,4 +5,4 @@
 ## v2
 
 ### beatmap
-- [search](https://github.com/cyperdark/osu-api-extended/wiki/beatmap.search)
+- [search](/cyperdark/osu-api-extended/wiki/v2.beatmap.search)
