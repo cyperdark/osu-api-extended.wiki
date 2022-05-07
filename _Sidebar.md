@@ -14,7 +14,7 @@
 - [list](/cyperdark/osu-api-extended/wiki/v2.beatmap.list)
 - [diff](/cyperdark/osu-api-extended/wiki/v2.beatmap.diff)
 - [set](/cyperdark/osu-api-extended/wiki/v2.beatmap.set)
-   - discussions
-      - [details](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.details)
-      - [posts](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.posts)
-      - [votes](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.votes)
+- discussions
+   - [details](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.details)
+   - [posts](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.posts)
+   - [votes](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.votes)
