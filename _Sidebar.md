@@ -3,15 +3,67 @@
 ## v1
 
 ## v2
-- [beatmap.search](/cyperdark/osu-api-extended/wiki/v2.beatmap.search)
-- [beatmap.attributes](/cyperdark/osu-api-extended/wiki/v2.beatmap.attributes)
-- [beatmap.events](/cyperdark/osu-api-extended/wiki/v2.beatmap.events)
-- *[beatmap.favourites](/cyperdark/osu-api-extended/wiki/v2.beatmap.favourites)
-- [beatmap.leaderboard](/cyperdark/osu-api-extended/wiki/v2.beatmap.leaderboard)
-- [beatmap.download](/cyperdark/osu-api-extended/wiki/v2.beatmap.download)
-- [beatmap.list](/cyperdark/osu-api-extended/wiki/v2.beatmap.list)
-- [beatmap.diff](/cyperdark/osu-api-extended/wiki/v2.beatmap.diff)
-- [beatmap.set](/cyperdark/osu-api-extended/wiki/v2.beatmap.set)
+- [backgrounds.seasonal](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+
 - [beatmap.discussions.details](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.details)
 - [beatmap.discussions.posts](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.posts)
 - [beatmap.discussions.votes](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.votes)
+- * [beatmap.favourites](/cyperdark/osu-api-extended/wiki/v2.beatmap.favourites)
+- [beatmap.leaderboard](/cyperdark/osu-api-extended/wiki/v2.beatmap.leaderboard)
+- [beatmap.attributes](/cyperdark/osu-api-extended/wiki/v2.beatmap.attributes)
+- [beatmap.download](/cyperdark/osu-api-extended/wiki/v2.beatmap.download)
+- [beatmap.search](/cyperdark/osu-api-extended/wiki/v2.beatmap.search)
+- [beatmap.events](/cyperdark/osu-api-extended/wiki/v2.beatmap.events)
+- [beatmap.list](/cyperdark/osu-api-extended/wiki/v2.beatmap.list)
+- [beatmap.diff](/cyperdark/osu-api-extended/wiki/v2.beatmap.diff)
+- [beatmap.set](/cyperdark/osu-api-extended/wiki/v2.beatmap.set)
+
+- [changelogs.details](/cyperdark/osu-api-extended/wiki/v2.changelogs.details)
+- [changelogs.list](/cyperdark/osu-api-extended/wiki/v2.changelogs.list)
+- [changelogs.lookup](/cyperdark/osu-api-extended/wiki/v2.changelogs.lookup)
+
+- [comments.list](/cyperdark/osu-api-extended/wiki/v2.comments.list)
+- [comments.details](/cyperdark/osu-api-extended/wiki/v2.comments.details)
+
+- [forum.topic.details](/cyperdark/osu-api-extended/wiki/v2.forum.topic.details)
+
+- [group.list](/cyperdark/osu-api-extended/wiki/v2.group.list)
+
+- [matches.details](/cyperdark/osu-api-extended/wiki/v2.matches.details)
+- [matches.list](/cyperdark/osu-api-extended/wiki/v2.matches.list)
+
+- [news.details](/cyperdark/osu-api-extended/wiki/v2.news.details)
+- [news.list](/cyperdark/osu-api-extended/wiki/v2.news.list)
+
+- [notifications.list](/cyperdark/osu-api-extended/wiki/v2.notifications.list)
+- [notifications.readed](/cyperdark/osu-api-extended/wiki/v2.notifications.readed)
+
+- [ranking.details](/cyperdark/osu-api-extended/wiki/v2.ranking.details)
+
+- [scores.download](/cyperdark/osu-api-extended/wiki/v2.scores.download)
+- [scores.details](/cyperdark/osu-api-extended/wiki/v2.scores.details)
+
+- [site.search](/cyperdark/osu-api-extended/wiki/v2.site.search)
+- [site.wiki](/cyperdark/osu-api-extended/wiki/v2.site.wiki)
+- [site.spotlights.list](/cyperdark/osu-api-extended/wiki/v2.site.spotlights.list)
+
+- [chat.updates](/cyperdark/osu-api-extended/wiki/v2.chat.updates)
+- [chat.presense](/cyperdark/osu-api-extended/wiki/v2.chat.presense)
+- [chat.channel.list](/cyperdark/osu-api-extended/wiki/v2.chat.channel.list)
+- [chat.channel.details](/cyperdark/osu-api-extended/wiki/v2.chat.channel.details)
+- [chat.channel.messages.list](/cyperdark/osu-api-extended/wiki/v2.chat.channel.messages.list)
+- [chat.channel.messages.readed](/cyperdark/osu-api-extended/wiki/v2.chat.channel.messages.readed)
+- [chat.channel.messages.send](/cyperdark/osu-api-extended/wiki/v2.chat.channel.messages.send)
+
+- [user.activity](/cyperdark/osu-api-extended/wiki/v2.user.activity)
+- [user.details](/cyperdark/osu-api-extended/wiki/v2.user.details)
+- [user.list](/cyperdark/osu-api-extended/wiki/v2.user.list)
+- [user.beatmaps.category](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.category)
+- [user.beatmaps.kudosu](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.kudosu)
+- [user.beatmaps.most_played](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.most_played)
+- [user.me.details](/cyperdark/osu-api-extended/wiki/v2.user.me.details)
+- [user.me.download.quota()](/cyperdark/osu-api-extended/wiki/v2.user.me.download.quota)
+- [user.scores.category](/cyperdark/osu-api-extended/wiki/v2.user.scores.category)
+- [user.scores.beatmap.all](/cyperdark/osu-api-extended/wiki/v2.user.scores.beatmap.all)
+- [user.scores.beatmap.best](/cyperdark/osu-api-extended/wiki/v2.user.scores.beatmap.best)
+- [user.me.friends](/cyperdark/osu-api-extended/wiki/v2.user.me.friends)
