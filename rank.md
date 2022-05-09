@@ -4,7 +4,7 @@ Return rank letter from hits
 
 ## Function
 ```js
-await E:.coding.npm.wip.osu-api-extended.dist.utility.tools.rank()
+tools.rank()
 ```
 ## Parameters
 

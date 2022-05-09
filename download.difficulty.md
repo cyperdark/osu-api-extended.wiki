@@ -4,7 +4,7 @@ Download ```.osu``` file
 
 ## Function
 ```js
-await E:.coding.npm.wip.osu-api-extended.dist.utility.tools.download.difficulty()
+tools.download.difficulty()
 ```
 ## Parameters
 

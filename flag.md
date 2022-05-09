@@ -4,7 +4,7 @@ Return country name from country code
 
 ## Function
 ```js
-await E:.coding.npm.wip.osu-api-extended.dist.utility.tools.country()
+tools.country()
 ```
 ## Parameters
 

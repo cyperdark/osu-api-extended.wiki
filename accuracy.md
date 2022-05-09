@@ -4,7 +4,7 @@ Return accuracy from hits object
 
 ## Function
 ```js
-await E:.coding.npm.wip.osu-api-extended.dist.utility.tools.accuracy()
+tools.accuracy()
 ```
 ## Parameters
 
