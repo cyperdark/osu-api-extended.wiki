@@ -4,7 +4,7 @@ Return pp and details about beatmap
 
 ## Function
 ```js
-await E:.coding.npm.wip.osu-api-extended.dist.utility.tools.pp.calculate()
+await tools.pp.calculate()
 ```
 ## Parameters
 
