@@ -1,5 +1,14 @@
 # Navigatiom
 
+## tools
+- [tools.country](/cyperdark/osu-api-extended/wiki/country)
+- [tools.accuracy](/cyperdark/osu-api-extended/wiki/accuracy)
+- [tools.rank](/cyperdark/osu-api-extended/wiki/rank)
+- [tools.download.difficulty](/cyperdark/osu-api-extended/wiki/download.difficulty)
+
+## mods
+- [mods](/cyperdark/osu-api-extended/wiki/mods)
+
 ## v1
 - [beatmap.set](/cyperdark/osu-api-extended/wiki/v1.beatmap.set)
 - [beatmap.diff](/cyperdark/osu-api-extended/wiki/v1.beatmap.diff)
