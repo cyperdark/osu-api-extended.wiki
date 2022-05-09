@@ -3,15 +3,19 @@ Welcome to the osu-api-extended wiki!
 # Navigatiom
 
 ## tools
-[tools.country](/cyperdark/osu-api-extended/wiki/flag) | [tools.accuracy](/cyperdark/osu-api-extended/wiki/accuracy) | [tools.rank](/cyperdark/osu-api-extended/wiki/rank) | [tools.download.difficulty](/cyperdark/osu-api-extended/wiki/download.difficulty)
+
+[tools.country](/cyperdark/osu-api-extended/wiki/flag) | [tools.accuracy](/cyperdark/osu-api-extended/wiki/accuracy) | [tools.rank](/cyperdark/osu-api-extended/wiki/rank) | [tools.download.difficulty](/cyperdark/osu-api-extended/wiki/download.difficulty) | [tools.pp.calculate](/cyperdark/osu-api-extended/wiki/pp.calculate)
 
 ## mods
+
 [mods](/cyperdark/osu-api-extended/wiki/mods)
 
 ## v1
+
 [beatmap.set](/cyperdark/osu-api-extended/wiki/v1.beatmap.set) | [beatmap.diff](/cyperdark/osu-api-extended/wiki/v1.beatmap.diff) | [beatmap.creator](/cyperdark/osu-api-extended/wiki/v1.beatmap.creator) | [beatmap.scores](/cyperdark/osu-api-extended/wiki/v1.beatmap.scores) | [user.details](/cyperdark/osu-api-extended/wiki/v1.user.details) | [user.scores.category](/cyperdark/osu-api-extended/wiki/v1.user.scores.category) | [match](/cyperdark/osu-api-extended/wiki/v1.match) | [replay](/cyperdark/osu-api-extended/wiki/v1.replay)
 
 ## v2
+
 [backgrounds.seasonal](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
 
 [beatmap.discussions.details](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.details) | [beatmap.discussions.posts](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.posts) | [beatmap.discussions.votes](/cyperdark/osu-api-extended/wiki/v2.beatmap.discussions.votes) | [beatmap.favourites](/cyperdark/osu-api-extended/wiki/v2.beatmap.favourites) | [beatmap.leaderboard](/cyperdark/osu-api-extended/wiki/v2.beatmap.leaderboard) | [beatmap.attributes](/cyperdark/osu-api-extended/wiki/v2.beatmap.attributes) | [beatmap.download](/cyperdark/osu-api-extended/wiki/v2.beatmap.download) | [beatmap.search](/cyperdark/osu-api-extended/wiki/v2.beatmap.search) | [beatmap.events](/cyperdark/osu-api-extended/wiki/v2.beatmap.events) | [beatmap.list](/cyperdark/osu-api-extended/wiki/v2.beatmap.list) | [beatmap.diff](/cyperdark/osu-api-extended/wiki/v2.beatmap.diff) | [beatmap.set](/cyperdark/osu-api-extended/wiki/v2.beatmap.set)

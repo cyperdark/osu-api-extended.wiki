@@ -5,6 +5,7 @@
 - [tools.accuracy](/cyperdark/osu-api-extended/wiki/accuracy)
 - [tools.rank](/cyperdark/osu-api-extended/wiki/rank)
 - [tools.download.difficulty](/cyperdark/osu-api-extended/wiki/download.difficulty)
+- [tools.pp.calculate](/cyperdark/osu-api-extended/wiki/pp.calculate)
 
 ## mods
 - [mods](/cyperdark/osu-api-extended/wiki/mods)
