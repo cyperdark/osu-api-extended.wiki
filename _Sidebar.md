@@ -1,7 +1,7 @@
 # Navigatiom
 
 ## tools
-- [tools.country](/cyperdark/osu-api-extended/wiki/country)
+- [tools.country](/cyperdark/osu-api-extended/wiki/flag)
 - [tools.accuracy](/cyperdark/osu-api-extended/wiki/accuracy)
 - [tools.rank](/cyperdark/osu-api-extended/wiki/rank)
 - [tools.download.difficulty](/cyperdark/osu-api-extended/wiki/download.difficulty)
