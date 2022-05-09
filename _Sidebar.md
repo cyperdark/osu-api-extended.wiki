@@ -1,6 +1,15 @@
 # Navigatiom
 
 ## v1
+- [beatmap.set](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+- [beatmap.diff](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+- [beatmap.creator](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+- [beatmap.scores](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+- [user.details](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+- [user.scores.category](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+- [match](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+- [replay](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
+
 
 ## v2
 - [backgrounds.seasonal](/cyperdark/osu-api-extended/wiki/v2.backgrounds.seasonal)
