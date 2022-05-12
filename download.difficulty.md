@@ -1,6 +1,5 @@
 Download ```.osu``` file
 
-## Authentication
 
 ## Function
 ```js
@@ -16,5 +15,5 @@ tools.download.difficulty()
 
 ## Response
 ```typescript
-Path to file
+D:/folder/beatmap_file.osu
 ```

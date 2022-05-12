@@ -1,6 +1,5 @@
 Return rank letter from hits
 
-## Authentication
 
 ## Function
 ```js
@@ -21,6 +20,5 @@ tools.rank()
 
 ## Response
 ```typescript
-rank letter Example: A | SH
-
+SH
 ```

@@ -1,6 +1,5 @@
 Return number or name of the mods
 
-## Authentication
 
 ## Function
 ```js

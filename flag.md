@@ -1,6 +1,5 @@
 Return country name from country code
 
-## Authentication
 
 ## Function
 ```js
@@ -14,5 +13,5 @@ tools.country()
 
 ## Response
 ```typescript
-string Example: Australia
+Australia
 ```

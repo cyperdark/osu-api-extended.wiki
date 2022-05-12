@@ -1,10 +1,9 @@
 Return pp and details about beatmap
 
-## Authentication
 
 ## Function
 ```js
-await tools.pp.calculate()
+tools.pp.calculate()
 ```
 ## Parameters
 

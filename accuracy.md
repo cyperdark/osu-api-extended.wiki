@@ -1,6 +1,5 @@
 Return accuracy from hits object
 
-## Authentication
 
 ## Function
 ```js
@@ -20,6 +19,5 @@ tools.accuracy()
 
 ## Response
 ```typescript
-Float number 99.99
-
+98.76
 ```
