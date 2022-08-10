@@ -1,6 +1,6 @@
 Welcome to the osu-api-extended wiki!
 
-# Navigatiom
+# Navigation
 
 ## tools
 
