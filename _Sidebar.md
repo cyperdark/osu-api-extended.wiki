@@ -1,4 +1,4 @@
-# Navigatiom
+# Navigation
 
 ## tools
 - [tools.country](/cyperdark/osu-api-extended/wiki/flag)
