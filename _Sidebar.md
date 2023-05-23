@@ -86,7 +86,7 @@
 - [v2.scores.user.beatmap](/cyperdark/osu-api-extended/wiki/v2.scores.user.beatmap)
 - [v2.scores.user.category](/cyperdark/osu-api-extended/wiki/v2.scores.user.category)
 
-- [v2.site.leaderboard.details](/cyperdark/osu-api-extended/wiki/v2.site.leaderboard.details)
+- [v2.site.ranking.details](/cyperdark/osu-api-extended/wiki/v2.site.ranking.details)
 
 - [v2.site.news.details](/cyperdark/osu-api-extended/wiki/v2.site.news.details)
 - [v2.site.news.list](/cyperdark/osu-api-extended/wiki/v2.site.news.list)
