@@ -75,16 +75,16 @@ scores: [beatmap](/cyperdark/osu-api-extended/wiki/v2.scores.beatmap) | [details
 
 <br>
 
-site: [ranking.details](/cyperdark/osu-api-extended/wiki/v2.site.ranking.details) | 
-[news.details](/cyperdark/osu-api-extended/wiki/v2.site.news.details) | [news.list](/cyperdark/osu-api-extended/wiki/v2.site.news.list) | 
+site: [ranking.details](/cyperdark/osu-api-extended/wiki/v2.site.ranking.details) |
+[news.details](/cyperdark/osu-api-extended/wiki/v2.site.news.details) | [news.list](/cyperdark/osu-api-extended/wiki/v2.site.news.list) |
 [search](/cyperdark/osu-api-extended/wiki/v2.site.search) | [wiki](/cyperdark/osu-api-extended/wiki/v2.site.wiki) | [spotlights.list](/cyperdark/osu-api-extended/wiki/v2.site.spotlights.list)
 
 <br>
 
-user: [activity](/cyperdark/osu-api-extended/wiki/v2.user.activity) | [details](/cyperdark/osu-api-extended/wiki/v2.user.details) | 
-[beatmaps.category](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.category) | [beatmaps.kudosu](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.kudosu) | [beatmaps.most.played](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.most.played) | 
+user: [activity](/cyperdark/osu-api-extended/wiki/v2.user.activity) | [details](/cyperdark/osu-api-extended/wiki/v2.user.details) |
+[beatmaps.category](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.category) | [beatmaps.kudosu](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.kudosu) | [beatmaps.most.played](/cyperdark/osu-api-extended/wiki/v2.user.beatmaps.most.played) |
 [me.details](/cyperdark/osu-api-extended/wiki/v2.user.me.details) | [me.download.quota](/cyperdark/osu-api-extended/wiki/v2.user.me.download.quota) | [me.friends](/cyperdark/osu-api-extended/wiki/v2.user.me.friends)
 
 <br>
 
-users: [details](/cyperdark/osu-api-extended/wiki/v2.users.details) | [groups.list](/cyperdark/osu-api-extended/wiki/v2.users.groups.list)
+users: [details](/cyperdark/osu-api-extended/wiki/v2.users.details)| [events](/cyperdark/osu-api-extended/wiki/v2.users.events) | [groups.list](/cyperdark/osu-api-extended/wiki/v2.users.groups.list)
