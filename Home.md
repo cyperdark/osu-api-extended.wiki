@@ -1,3 +1,5 @@
+- [tools.country](wiki/flag)
+
 ## tools
 
 - [tools.country](/cyperdark/osu-api-extended/wiki/flag)
