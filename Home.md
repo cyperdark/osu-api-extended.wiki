@@ -1,4 +1,4 @@
-- [tools.country](/flag)
+- [tools.country](flag)
 
 ## tools
 
