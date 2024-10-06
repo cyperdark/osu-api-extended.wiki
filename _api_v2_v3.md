@@ -106,6 +106,7 @@ Those API Endpoints available for version **v3.x.x** of the package
 - [users.events](v2.users.events_v3)
 - [users.kudosu](v2.users.kudosu_v3)
 - [users.list](v2.users.list_v3)
+- [users.lookup](v2.users.lookup_v3)
 
 ### wiki
 
