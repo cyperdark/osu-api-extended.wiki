@@ -27,7 +27,6 @@ Those API Endpoints available for version **v3.x.x** of the package
 ### chat
 
 - [chat.actions](v2.chat.actions_v3)
-- [chat.channels.actions](v2.chat.channels.actions_v3)
 - [chat.channels.list](v2.chat.channels.list_v3)
 - [chat.details](v2.chat.details_v3)
 - [chat.messages](v2.chat.messages_v3)
