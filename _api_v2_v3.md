@@ -61,6 +61,9 @@ Those API Endpoints available for version **v3.x.x** of the package
 - [forums.topics.actions({ type: 'edit_post' })](v2.forums.topics.actions_v3)
 - [forums.topics.actions({ type: 'edit_topic' })](v2.forums.topics.actions_v3)
 - [forums.topics.details](v2.forums.topics.details_v3)
+- [forums.topics.list](v2.forums.topics.list_v3)
+- [forums.details](v2.forums.details_v3)
+- [forums.list](v2.forums.list_v3)
 
 ### groups
 
@@ -111,6 +114,7 @@ Those API Endpoints available for version **v3.x.x** of the package
 - [scores.list({ type: 'user_firsts' })](v2.scores.list_v3)
 - [scores.list({ type: 'user_pinned' })](v2.scores.list_v3)
 - [scores.list({ type: 'user_recent' })](v2.scores.list_v3)
+- [scores.list({ type: 'latest_ranked' })](v2.scores.list_v3)
 
 ### search
 
